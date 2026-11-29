@@ -1,0 +1,50 @@
+code/rare_state/discover_ast_states.py:290: FutureWarning:
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_ast, x='drug', y='delta_dispersion', order=order_drugs, palette='Set2', ax=axes[0])
+code/rare_state/discover_ast_states.py:297: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  axes[0].set_xticklabels(['Adagrasib\n(KRASi)', 'Almonertinib\n(EGFRi)', 'Vinblastine\n(Cytotoxic)', 'Raltitrexed\n(Cytotoxic)', 'Clonidine\n(Inert Control)'], rotation=0)
+--- Steps 15 & 16: Executing AST Discovery & Pre-Freezing Protocol ---
+Global cell state decomposition:
+  Viable cells: 25092 (96.2%)
+  Dying / Stressed cells: 986 (3.8%)
+Loaded DMSO 5.0% baseline null drift: 0.0457
+Evaluated 265 drug conditions against matched DMSO baselines.
+Saved classified cell states to data_processed/tahoe_mvp_cells_classified.parquet
+
+AST Summary by Drug:
+                              n_viable  ...  is_significant_tail
+drug                                    ...
+Adagrasib                       41.526  ...                   27
+Almonertinib (hydrochloride)    35.769  ...                   18
+Clonidine (hydrochloride)       32.833  ...                    5
+Raltitrexed                     47.705  ...                   52
+Vinblastine (sulfate)           57.928  ...                   54
+
+[5 rows x 6 columns]
+
+--- Running AST Marker Differential Expression ---
+HOP62 Adagrasib: AST cells N = 6, Dominant cells N = 114
+Top 10 upregulated genes in HOP62 AST:
+        gene  log2fc      pval  mean_ast  mean_dom
+980     MT2A  1.8722  0.004434    3.5642    1.6920
+757   UBE2E2  1.6650  0.004913    3.3408    1.6758
+157    USP53  1.6294  0.000365    2.0030    0.3736
+87   DENND4A  1.6227  0.001478    2.3289    0.7061
+652    ALDOA  1.5734  0.002351    3.0164    1.4430
+928   SAMD4A  1.5526  0.007708    2.8269    1.2743
+592    CADM1  1.5431  0.009552    2.1959    0.6528
+840      NCL  1.5320  0.001707    3.0796    1.5476
+34      SDC4  1.5281  0.004523    2.1599    0.6319
+220   DYRK1A  1.4585  0.007544    2.5952    1.1367
+
+--- Running G4 Self-Proof: Downsampling Sensitivity ---
+Downsampling correlation (Full N vs N=30): Pearson r = 0.7572, p = 4.41e-19
+
+--- Running G4 Self-Proof: Cell Cycle Decomposition ---
+Conditions evaluated for cycle independence: 183
+Conditions with pure G1 arrest: 7 (0% artifactual G1 collapse)
+Saved frozen definition to results/rare_state/ast_frozen_definition_v1.json
+Generated figure: figures/rare_state/fig_ast_discovery_overview.png
+Generated figure: figures/rare_state/fig_ast_volcano_de.png

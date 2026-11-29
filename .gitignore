@@ -18,3 +18,7 @@ ENV/
 *.tar.gz
 data_raw/
 data_processed/*.h5ad
+
+# Local forensic workspace (raw inputs, copied code, intermediate matrices)
+/audit/raw_recalculation/
+*.part

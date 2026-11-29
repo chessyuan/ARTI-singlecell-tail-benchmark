@@ -1,0 +1,13 @@
+--- Running P11: Definition Stability Benchmark ---
+Evaluated conditions: 263
+10% Cutoff (p90 excess) -> r_v1: 0.7459 rep_r: 0.0695
+5% Cutoff (p95 excess) -> r_v1: 0.6296 rep_r: 0.1712
+2.5% Cutoff (p97.5 excess) -> r_v1: 0.5104 rep_r: 0.2136
+1% Cutoff (p99 excess) -> r_v1: 0.4393 rep_r: 0.2559
+Top 10% Tail Mean Excess -> r_v1: 0.6387 rep_r: 0.1464
+Top 5% Tail Mean Excess -> r_v1: 0.5114 rep_r: 0.2015
+Top 2.5% Tail Mean Excess -> r_v1: 0.4519 rep_r: 0.1991
+Top 1% Tail Mean Excess -> r_v1: 0.3409 rep_r: 0.2036
+Interquartile Range Excess -> r_v1: 0.4688 rep_r: 0.1614
+Median Absolute Dev Excess -> r_v1: 0.5459 rep_r: 0.0002
+Successfully completed P11.

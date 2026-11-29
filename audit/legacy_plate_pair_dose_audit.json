@@ -1,0 +1,26 @@
+[
+  {
+    "plate_pair": "plate4_vs_plate14",
+    "old_pairs": 79,
+    "same_dose_pairs": 7,
+    "different_dose_pairs": 72,
+    "old_pearson": 0.41726093979099094,
+    "same_dose_legacy_metric_pearson": 0.44581679971938076
+  },
+  {
+    "plate_pair": "plate4_vs_plate6",
+    "old_pairs": 42,
+    "same_dose_pairs": 3,
+    "different_dose_pairs": 39,
+    "old_pearson": 0.3417956982742159,
+    "same_dose_legacy_metric_pearson": -0.7556448738337052
+  },
+  {
+    "plate_pair": "plate6_vs_plate14",
+    "old_pairs": 47,
+    "same_dose_pairs": 47,
+    "different_dose_pairs": 0,
+    "old_pearson": 0.0041700676224577515,
+    "same_dose_legacy_metric_pearson": 0.0041700676224577515
+  }
+]

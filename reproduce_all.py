@@ -1,88 +1,43 @@
-#!/usr/bin/env python3
-"""
-reproduce_all.py - Configured analysis runner for the ARTI research project.
-
-The required raw and processed datasets must be prepared locally before execution.
-The runner does not download all source data or rebuild every processed matrix.
-
-Usage:
-    python reproduce_all.py [--skip-figures]
-"""
-
-import os
-import sys
-import time
-import subprocess
+"""Supported private audit entrypoint. Never changes GitHub visibility."""
+from pathlib import Path
 import argparse
+import json
+import os
+import subprocess
+import sys
 
-def run_step(step_name, command):
-    print(f"\n========================================================")
-    print(f"[*] RUNNING: {step_name}")
-    print(f"[*] COMMAND: {command}")
-    print(f"========================================================")
-    t0 = time.time()
-    res = subprocess.run(command, shell=True, capture_output=True, text=True)
-    dt = time.time() - t0
-    
-    if res.returncode != 0:
-        print(f"[!] FAILED: {step_name} (exit code {res.returncode}, {dt:.2f}s)")
-        print("--- STDERR ---")
-        print(res.stderr[-1000:] if len(res.stderr) > 1000 else res.stderr)
-        print("--- STDOUT ---")
-        print(res.stdout[-1000:] if len(res.stdout) > 1000 else res.stdout)
-        return False
-    else:
-        print(f"[+] SUCCESS: {step_name} ({dt:.2f}s)")
-        if res.stdout:
-            lines = res.stdout.strip().split("\n")
-            for l in lines[-5:]:
-                print(f"    {l}")
-        return True
+ROOT=Path(__file__).resolve().parent
+
+def run(name):
+    subprocess.run([sys.executable,str(ROOT/"code/audit"/name)],cwd=ROOT,check=True)
+
+def release_check():
+    gate=json.loads((ROOT/"audit/RELEASE_GATE.json").read_text(encoding="utf-8"))
+    print(json.dumps(gate,indent=2))
+    # Only explicit independent scientific sign-off could remove this hold.
+    return 1 if gate.get("status")!="APPROVED" else 0
 
 def main():
-    parser = argparse.ArgumentParser(description="Analysis runner for ARTI; requires prepared local datasets")
-    parser.add_argument("--skip-figures", action="store_true", help="Skip figure rendering")
-    args = parser.parse_args()
-    
-    print("=" * 70)
-    print("ARTI ANALYSIS PIPELINE")
-    print("Acute Single-Cell Drug-Response Tail Heterogeneity")
-    print("Requires prepared local inputs; see README.md.")
-    print("=" * 70)
-    
-    steps = [
-        ("Step 1: G10 Falsification & Null 3 Re-check", "python code/external_dtp/check_null3_details.py"),
-        ("Step 2: P1 Comparator Metric Benchmark (C0-C5)", "python code/benchmark/run_p1_comparator_benchmark.py"),
-        ("Step 3: P2 Replicate Reproducibility (Plate 4 vs 14)", "python code/benchmark/run_p2_replicate_reproducibility.py"),
-        ("Step 4: P2 Transcriptional Program Concordance", "python code/benchmark/run_p2_program_concordance.py"),
-        ("Step 5: P3 Dose-Response Architecture", "python code/benchmark/run_p3_dose_response_architecture.py"),
-        ("Step 6: P5 Context Dependence & Variance Partitioning", "python code/benchmark/run_p5_variance_partitioning.py"),
-        ("Step 7: P7 External Validation - SciPlex2", "python code/external_validation/run_sciplex2_p7_benchmark.py"),
-        ("Step 8: P7 External Validation - Aissa et al.", "python code/external_validation/run_aissa_p7_benchmark.py"),
-        ("Step 9: P11 Definition Stability", "python code/benchmark/run_p11_definition_stability.py"),
-        ("Step 10: P12 Negative Controls Floor", "python code/benchmark/run_p12_negative_controls.py"),
-    ]
-    
-    if not args.skip_figures:
-        steps.append(("Step 11: Main Figures 1-7 & Source Data Generation", "python code/figures/generate_all_main_figures.py"))
-        
-    start_time = time.time()
-    results = []
-    
-    for name, cmd in steps:
-        ok = run_step(name, cmd)
-        results.append((name, ok))
-        if not ok:
-            print(f"\n[!] Pipeline halted due to error in {name}")
-            sys.exit(1)
-            
-    total_time = time.time() - start_time
-    print("\n" + "=" * 70)
-    print(f"ANALYSIS PIPELINE COMPLETE in {total_time:.2f}s")
-    print("=" * 70)
-    for name, ok in results:
-        print(f"  {'[PASS]' if ok else '[FAIL]'} {name}")
-    print("\nConfigured analysis stages completed. Run the independent audit commands documented in README.md separately.")
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--fetch",action="store_true",help="Download and verify public source files")
+    p.add_argument("--prepare",action="store_true",help="Rebuild Tahoe and SciPlex2 matrices")
+    p.add_argument("--legacy",action="store_true",help="Run isolated legacy forensic stages and compare all archived tables")
+    p.add_argument("--check-release",action="store_true",help="Check release gate only")
+    args=p.parse_args()
+    if args.check_release:
+        return release_check()
+    for k,v in {"OMP_NUM_THREADS":"2","OPENBLAS_NUM_THREADS":"2","MKL_NUM_THREADS":"2","MPLBACKEND":"Agg","PYTHONUTF8":"1"}.items():
+        os.environ.setdefault(k,v)
+    if args.fetch: run("fetch_inputs.py")
+    if args.prepare:
+        run("rebuild_tahoe.py")
+        run("rebuild_sciplex2.py")
+    run("audit_dtp_inputs.py")
+    run("independent_benchmark.py")
+    if args.legacy:
+        run("run_raw_recalculation.py")
+        run("compare_legacy_results.py")
+    return release_check()
 
-if __name__ == '__main__':
-    main()
+if __name__=="__main__":
+    sys.exit(main())

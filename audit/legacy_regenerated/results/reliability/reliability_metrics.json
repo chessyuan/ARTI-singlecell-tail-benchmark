@@ -1,0 +1,16 @@
+{
+  "total_conditions_evaluated": 759,
+  "global_dmso_noise": 12.70602089881897,
+  "class_counts": {
+    "R1": 372,
+    "R0": 358,
+    "R2": 26,
+    "R3": 3
+  },
+  "r3_count": 3,
+  "r2_count": 26,
+  "r1_count": 372,
+  "r0_count": 358,
+  "adagrasib_r3_r2_count": 6,
+  "gate_g2_verdict": "PASS"
+}

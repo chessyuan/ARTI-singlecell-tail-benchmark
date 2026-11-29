@@ -1,0 +1,21 @@
+{
+  "primary_model": "HOP62 + Adagrasib",
+  "n_ast_cells": 6,
+  "n_dominant_cells": 114,
+  "modules_evaluated": [
+    "Apoptosis",
+    "ISR",
+    "Heat_Shock",
+    "Oxidative_Stress",
+    "Immediate_Early",
+    "Mitochondrial"
+  ],
+  "apoptosis_pval": 0.14684,
+  "isr_pval": 0.17743,
+  "mean_ast_dispersion": 18.1487,
+  "mean_stress_matched_dominant_dispersion": 12.3524,
+  "excess_dispersion_stress_matched": 5.7963,
+  "stress_matched_dispersion_paired_pvalue": 0.02295953966677189,
+  "is_stress_dominated_artifact": false,
+  "gate_g5d_verdict": "PASS"
+}

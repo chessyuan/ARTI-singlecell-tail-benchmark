@@ -1,0 +1,17 @@
+{
+  "accession": "GSE275199",
+  "cells": 8748,
+  "features": 36601,
+  "feature_types": {
+    "Gene Expression": 36601
+  },
+  "qc_thresholds": {
+    "mitochondrial_percent_lt": 15,
+    "counts_ge": 1000,
+    "genes_ge": 500
+  },
+  "qc_pass_cells": 8534,
+  "per_cell_treatment_labels_verified": false,
+  "status": "BLOCKED_UNVERIFIED_SAMPLE_ASSIGNMENTS",
+  "reason": "The released gene-expression matrix and pooled barcode list do not establish per-cell hashtag assignments. Expression clusters cannot substitute for experimental sample labels."
+}

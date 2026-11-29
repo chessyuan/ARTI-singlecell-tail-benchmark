@@ -1,0 +1,15 @@
+{
+  "raw_shards": 9,
+  "raw_rows": 254021,
+  "selected_cells": 26078,
+  "observed_genes": 39199,
+  "selected_drugs": 6,
+  "control_cells": 7714,
+  "treated_cells": 18364,
+  "qc_pass_cells": 25092,
+  "special_token_entries_removed": 26078,
+  "historical_treatment_groups": 759,
+  "exactly_matched_treatment_groups": 759,
+  "reconstructed_treatment_groups": 759,
+  "rebuilt_h5ad_sha256": "e507834522c0ef474844320b09b1aa5800fa9c9dcc8c9376306f13c7670e6a59"
+}

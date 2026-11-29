@@ -1,0 +1,4 @@
+--- Running G5: ASTR Finalization across All Conditions ---
+Generated tables/astr/astr_all_conditions.csv with 265 conditions.
+Conditions with FDR < 0.05: 70
+Conditions with operational threshold (DeltaDisp > 0.50, N >= 30, FDR < 0.05): 55

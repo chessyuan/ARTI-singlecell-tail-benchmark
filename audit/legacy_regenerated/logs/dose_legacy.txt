@@ -1,0 +1,15 @@
+--- Running P3: Dose-Response Architecture Analysis ---
+Evaluated dose architecture across 133 drug-cell line pairs.
+
+Dose-Response Architecture Breakdown:
+  Tail_Shift_Without_Bulk_Effect  :  66 (49.6%)
+  Sub_Threshold_or_Tolerant       :  29 (21.8%)
+  Monotonic_Co_Expansion          :  23 (17.3%)
+  Adaptive_Heterogeneity_Window   :  15 (11.3%)
+
+Paired Test across 100-Fold Dose Escalation (0.05 uM -> 5.0 uM):
+  Mean Response (AR1): Low = 10.929, High = 10.060 (t = -4.14, p = 6.05e-05)
+  Tail Index (ARTI):   Low = 0.061, High = 0.340 (t = +5.21, p = 7.18e-07)
+  Correlation between Delta Mean and Delta ARTI: r = -0.1007 (p = 2.49e-01)
+  Dose Order Permutation Test: Observed Diff = +0.2792, Empirical p = 0.0000
+Saved figure to figures/benchmark/fig_dose_response_architecture.png

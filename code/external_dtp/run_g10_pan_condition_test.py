@@ -1,3 +1,6 @@
+# AUDIT HOLD: legacy implementation below is retained for inspection only.
+raise SystemExit('BLOCKED: authenticated per-cell GSE275199 treatment labels unavailable. Expression clusters are not experimental assignments. See audit/RECALCULATION_REPORT.md.')
+
 import os
 import json
 import anndata

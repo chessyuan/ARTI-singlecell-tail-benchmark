@@ -1,0 +1,25 @@
+{
+  "total_dmso_cells_analyzed": 7714,
+  "quantiles_tested": [
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "mean_false_tail_rates": {
+    "1.0%": 0.0118375,
+    "2.5%": 0.026875,
+    "5.0%": 0.051550000000000006,
+    "10.0%": 0.101725
+  },
+  "mean_well_to_well_drift": {
+    "1.0%": 0.02075,
+    "2.5%": 0.0247375,
+    "5.0%": 0.045691666666666665,
+    "10.0%": 0.09749583333333334
+  },
+  "max_well_to_well_drift_5pct": 0.1232,
+  "nominal_5pct_null_floor": 0.05,
+  "significance_excess_threshold_delta": 0.045,
+  "calibration_status": "CALIBRATED_FROZEN"
+}

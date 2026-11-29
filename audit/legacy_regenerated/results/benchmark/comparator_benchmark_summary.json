@@ -1,0 +1,85 @@
+{
+  "conditions_evaluated": 263,
+  "bivariate_correlations": {
+    "c0_pseudobulk_l2": {
+      "pearson_r": -0.07532727099879422,
+      "pearson_p": 0.22340843465296892,
+      "spearman_rho": -0.01664190742064947,
+      "spearman_p": 0.7882225467219679,
+      "r_squared": 0.005674197756125784
+    },
+    "c1_e_distance": {
+      "pearson_r": -0.15707014074357253,
+      "pearson_p": 0.010742359765326252,
+      "spearman_rho": -0.1518273906745157,
+      "spearman_p": 0.013708826191506821,
+      "r_squared": 0.024671029113205685
+    },
+    "c2_response_penetrance_fraction": {
+      "pearson_r": 0.017823288534803375,
+      "pearson_p": 0.7735831115493083,
+      "spearman_rho": 0.052452622915019356,
+      "spearman_p": 0.39690030653458774,
+      "r_squared": 0.0003176696141948534
+    },
+    "c2_mean_projection_magnitude": {
+      "pearson_r": -0.1805695455629304,
+      "pearson_p": 0.0032970846401691764,
+      "spearman_rho": -0.1553704255863719,
+      "spearman_p": 0.011635084268478499,
+      "r_squared": 0.032605360784803195
+    },
+    "c3_simple_dispersion": {
+      "pearson_r": -0.059143872237457325,
+      "pearson_p": 0.33936516897257263,
+      "spearman_rho": -0.07176970998699149,
+      "spearman_p": 0.24610524720742036,
+      "r_squared": 0.0034979976232406753
+    },
+    "c4_transcriptomic_entropy": {
+      "pearson_r": -0.3420799671992551,
+      "pearson_p": 1.2418508663618751e-08,
+      "spearman_rho": -0.32701862616528965,
+      "spearman_p": 5.696870713890933e-08,
+      "r_squared": 0.11701870395904344
+    },
+    "c5_dist_to_control_centroid": {
+      "pearson_r": -0.12669481562835222,
+      "pearson_p": 0.04005916067307126,
+      "spearman_rho": -0.1429846457492816,
+      "spearman_p": 0.02035669198263906,
+      "r_squared": 0.01605157630710216
+    },
+    "c2_ps_fraction": {
+      "pearson_r": 0.017823288534803375,
+      "pearson_p": 0.7735831115493083,
+      "spearman_rho": 0.052452622915019356,
+      "spearman_p": 0.39690030653458774,
+      "r_squared": 0.0003176696141948534
+    },
+    "c2_ps_mean_magnitude": {
+      "pearson_r": -0.1805695455629304,
+      "pearson_p": 0.0032970846401691764,
+      "spearman_rho": -0.1553704255863719,
+      "spearman_p": 0.011635084268478499,
+      "r_squared": 0.032605360784803195
+    }
+  },
+  "multivariate_model": {
+    "r_squared": 0.15113907562840834,
+    "adj_r_squared": 0.12783701103781575,
+    "f_statistic": 6.486080880980169,
+    "f_pvalue": 4.785819706402226e-07,
+    "residual_orthogonal_variance_fraction": 0.8488609243715917
+  },
+  "e_distance_decomposition": {
+    "r_vs_c0_l2": 0.6376298472335261,
+    "r_vs_c5_ctrl_centroid": 0.4846023031217226,
+    "r_vs_c3_dispersion": 0.04060571618133574,
+    "r_vs_arti": -0.15707014074357253
+  },
+  "nonlinear_redundancy_cv": {
+    "random_forest_cv_r2": 0.03198058576233289,
+    "gradient_boosting_cv_r2": 0.008953424175525516
+  }
+}

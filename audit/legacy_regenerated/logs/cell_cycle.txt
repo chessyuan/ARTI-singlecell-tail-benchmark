@@ -1,0 +1,10 @@
+--- Running Gate G5C: Cell-Cycle Conditioned Analysis ---
+AST Phase Distribution: {'G1': 0.4355, 'G2M': 0.4342, 'S': 0.1304}
+Dominant Response Phase Distribution: {'G1': 0.4248, 'G2M': 0.415, 'S': 0.1602}
+OLS Regression in HOP62 Adagrasib (dispersion ~ is_ast + s_score + g2m_score):
+  AST coefficient: 4.7056, p-value: 2.64e-04, R2: 0.2516
+Cell-Cycle Matched Comparison:
+  Mean AST distance: 18.1487
+  Mean Matched Dominant distance: 14.0958
+  Paired t-test: t = 3.1305, p = 0.0259
+Saved tables/astr/ast_cell_cycle_conditioned.csv successfully!

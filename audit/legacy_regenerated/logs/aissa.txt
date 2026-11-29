@@ -1,0 +1,22 @@
+=== Running P7 External Acute Perturbation Benchmark on Aissa et al. 2021 ===
+Loaded 119071 cells, 17820 genes.
+QC pass cells: 6847 / 119071 (5.8%)
+perturbation
+osimertinib               1946
+control                   1792
+osimertinib+crizotinib    1592
+crizotinib                1517
+Name: count, dtype: int64
+PCA explained variance ratio (5 PCs): 18.17%
+Saved tables/benchmark/aissa_external_benchmark.csv.
+
+--- Aissa et al. 2021 External Benchmark Summary ---
+Perturbation                crizotinib: ARTI = +1.2496 +/- 0.3751, C0 = 5.2778, C1 = 0.9759
+Perturbation               osimertinib: ARTI = +0.6933 +/- 0.1411, C0 = 13.6440, C1 = 10.3999
+Perturbation    osimertinib+crizotinib: ARTI = -0.0812 +/- 0.2226, C0 = 16.1979, C1 = 15.6134
+
+Replicate split-half consistency: Pearson r = +0.9739 (p = 0.1457)
+Correlation r(ARTI, C0 Pseudobulk L2) = -0.8449 (p = 7.3667e-05)
+Correlation r(ARTI, C1 Energy Dist)   = -0.8782 (p = 1.6586e-05)
+Correlation r(ARTI, C2 PS Magnitude)  = -0.8425 (p = 8.0899e-05)
+Completed Aissa et al. benchmark in 1.1s.

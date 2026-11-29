@@ -3,13 +3,26 @@ import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr, pearsonr
 
-print("--- Testing State-Program Concordance across Independent Replicates ---")
+print("--- Testing State-Program Concordance across Legacy Plate Pairs ---")
 adata = anndata.read_h5ad('data_processed/tahoe_mvp_adata.h5ad')
 classified = pd.read_parquet('data_processed/tahoe_mvp_cells_classified.parquet')
 
 # Join classification to adata
-adata.obs = adata.obs.set_index('cell_id')
-adata.obs['cell_state_category'] = classified.set_index('cell_id')['cell_state_category']
+def by_cell_id(frame):
+    if 'cell_id' in frame.columns:
+        frame = frame.set_index('cell_id')
+    elif frame.index.name != 'cell_id':
+        raise ValueError('Missing explicit cell_id index')
+    if not frame.index.is_unique:
+        raise ValueError('Duplicate cell identifiers')
+    return frame
+adata.obs = by_cell_id(adata.obs)
+classified = by_cell_id(classified)
+labels = classified['cell_state_category'].reindex(adata.obs.index)
+if labels.isna().any():
+    raise ValueError('Missing classification for expression-matrix cell')
+adata.obs['cell_state_category'] = labels
+print('FORENSIC ONLY: legacy plate comparison may mix doses; not independent replication.')
 
 # Find conditions with ART cells in both Plate 4 and Plate 14
 p4_p14_matched = pd.read_csv('tables/benchmark/replicate_reproducibility_pairs.csv')

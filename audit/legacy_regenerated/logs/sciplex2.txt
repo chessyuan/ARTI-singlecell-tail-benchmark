@@ -1,0 +1,40 @@
+code/external_validation/run_sciplex2_p7_benchmark.py:91: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  for (drug, dose, well), grp in qc_obs.groupby(['drug', 'dose', 'well']):
+=== Running P7 External Acute Perturbation Benchmark on SciPlex2 ===
+Loaded 24262 cells, 58347 genes.
+QC pass cells: 23733 / 24262 (97.8%)
+Selecting top 1000 HVGs and computing 5-PC PCA...
+PCA explained variance ratio (5 PCs): 17.52%
+Vehicle baseline Nutlin: N=1002, overall disp=11.1342, Plate A=10.9943, Plate B=11.0953
+Vehicle baseline    Dex: N=914, overall disp=10.9059, Plate A=10.6305, Plate B=11.1305
+Vehicle baseline   SAHA: N=1005, overall disp=11.3803, Plate A=11.2215, Plate B=11.5022
+Vehicle baseline    BMS: N=980, overall disp=11.4138, Plate A=11.4704, Plate B=11.3035
+Computed metrics for 188 well conditions. Saved tables/benchmark/sciplex2_condition_metrics.csv.
+Active perturbation conditions: 164
+
+--- SciPlex2 Replicate Reproducibility Results ---
+Drug-dose pairs evaluated (Plate A vs B): 28
+Pearson r = +0.7509 (p = 4.1625e-06)
+Spearman rho = +0.6825 (p = 6.2996e-05)
+ICC(2,1) = +0.7155, ICC(3,1) = +0.7507
+Dose response    BMS: Spearman rho(dose, ARTI) = +0.1926 (p = 2.3374e-01)
+Dose response    Dex: Spearman rho(dose, ARTI) = +0.2013 (p = 2.0103e-01)
+Dose response Nutlin: Spearman rho(dose, ARTI) = -0.1155 (p = 4.7806e-01)
+Dose response   SAHA: Spearman rho(dose, ARTI) = +0.7239 (p = 6.0576e-08)
+Overall dose-ARTI correlation: Spearman rho = +0.2034 (p = 8.9852e-03)
+
+--- SciPlex2 Comparator Decoupling Results ---
+r(ARTI, C0 Pseudobulk L2) = +0.3554 (R2 = 0.1263, p = 3.0069e-06)
+r(ARTI, C1 Energy Dist)   = +0.2438 (R2 = 0.0594, p = 1.6540e-03)
+r(ARTI, C2 PS Magnitude)  = +0.3308 (R2 = 0.1095, p = 1.5120e-05)
+r(ARTI, C2 PS Fraction)   = +0.0268 (R2 = 0.0007, p = 7.3327e-01)
+r(ARTI, C3 Simple Disp)   = +0.9929 (R2 = 0.9858, p = 1.1859e-151)
+Multivariate OLS R2 on all comparators: 0.9894
+ARTI Independent Residual Variance: 1.06%
+
+--- SciPlex2 Vehicle Null Calibration ---
+Vehicle wells evaluated: 24
+Vehicle mean ARTI: -0.0177 +/- 0.2229
+Vehicle false positive tail rate (ARTI > 0.05): 50.00% (12 / 24)
+
+Completed SciPlex2 P7 Benchmark in 1.9s.

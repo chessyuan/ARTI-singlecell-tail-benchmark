@@ -1,0 +1,60 @@
+--- Running Gate G5B: Repeated Downsampling Stability Protocol ---
+Eligible conditions for N=30 downsampling (N_qc >= 50): 96
+Eligible conditions for N=50 downsampling (N_qc >= 80): 28
+--- Gate G5B Repeated Downsampling Summary ---
+{
+  "N30": {
+    "target_n": 30,
+    "n_conditions": 96,
+    "n_seeds": 50,
+    "pearson_median": 0.7289,
+    "pearson_iqr": 0.0238,
+    "pearson_ci95": [
+      0.695,
+      0.7556
+    ],
+    "spearman_median": 0.6789,
+    "spearman_iqr": 0.0359,
+    "spearman_ci95": [
+      0.6513,
+      0.7279
+    ],
+    "top_decile_overlap_median": 0.2222,
+    "top_decile_overlap_ci95": [
+      0.1111,
+      0.3333
+    ],
+    "class_agreement_median": 0.6875,
+    "class_agreement_ci95": [
+      0.6771,
+      0.6979
+    ]
+  },
+  "N50": {
+    "target_n": 50,
+    "n_conditions": 28,
+    "n_seeds": 50,
+    "pearson_median": 0.7571,
+    "pearson_iqr": 0.0444,
+    "pearson_ci95": [
+      0.6759,
+      0.8112
+    ],
+    "spearman_median": 0.7482,
+    "spearman_iqr": 0.0542,
+    "spearman_ci95": [
+      0.6301,
+      0.8012
+    ],
+    "top_decile_overlap_median": 0.3333,
+    "top_decile_overlap_ci95": [
+      0.0,
+      0.3333
+    ],
+    "class_agreement_median": 0.6786,
+    "class_agreement_ci95": [
+      0.6786,
+      0.7143
+    ]
+  }
+}

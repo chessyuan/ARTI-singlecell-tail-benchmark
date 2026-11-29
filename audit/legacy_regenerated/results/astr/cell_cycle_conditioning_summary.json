@@ -1,0 +1,23 @@
+{
+  "ast_cells_evaluated": 767,
+  "dominant_cells_evaluated": 24325,
+  "ast_phase_distribution": {
+    "G1": 0.4355,
+    "G2M": 0.4342,
+    "S": 0.1304
+  },
+  "dominant_phase_distribution": {
+    "G1": 0.4248,
+    "G2M": 0.415,
+    "S": 0.1602
+  },
+  "phase_chi2_statistic": 5.1417,
+  "phase_chi2_pvalue": 0.07647128927782716,
+  "hop62_adagrasib_ols_ast_coef": 4.7056,
+  "hop62_adagrasib_ols_ast_pvalue": 0.0002643916140776511,
+  "hop62_adagrasib_ols_r2": 0.2516,
+  "matched_ast_mean_distance": 18.1487,
+  "matched_dominant_mean_distance": 14.0958,
+  "paired_ttest_pvalue": 0.02594154141843319,
+  "cell_cycle_independence_verdict": "PASS"
+}

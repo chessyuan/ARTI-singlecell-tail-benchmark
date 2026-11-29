@@ -1,0 +1,20 @@
+--- Running Gate G5E: AST Differential Expression Re-Audit ---
+Top 15 Upregulated Genes in HOP62 AST with FDR & Stress Program Annotations:
+        gene  log2_fold_change  raw_p_value  bh_fdr                   stress_program_annotation
+980     MT2A            1.8722     0.004434     NaN  Metallothionein / Heavy metal & ROS stress
+757   UBE2E2            1.6650     0.004913     NaN                Non_Generic_Stress_Candidate
+157    USP53            1.6294     0.000365     NaN                Non_Generic_Stress_Candidate
+87   DENND4A            1.6227     0.001478     NaN                Non_Generic_Stress_Candidate
+652    ALDOA            1.5734     0.002351     NaN                Non_Generic_Stress_Candidate
+928   SAMD4A            1.5526     0.007708     NaN                Non_Generic_Stress_Candidate
+592    CADM1            1.5431     0.009552     NaN                Non_Generic_Stress_Candidate
+840      NCL            1.5320     0.001707     NaN                Non_Generic_Stress_Candidate
+34      SDC4            1.5281     0.004523     NaN                Non_Generic_Stress_Candidate
+220   DYRK1A            1.4585     0.007544     NaN                Non_Generic_Stress_Candidate
+780     CMIP            1.4129     0.012813     NaN                Non_Generic_Stress_Candidate
+496    H3-3B            1.3757     0.015804     NaN                Non_Generic_Stress_Candidate
+181    STAU1            1.3673     0.009267     NaN                Non_Generic_Stress_Candidate
+199   CAMTA1            1.3635     0.015030     NaN                Non_Generic_Stress_Candidate
+264     MON2            1.3458     0.015765     NaN                Non_Generic_Stress_Candidate
+
+Saved tables/astr/ast_de_reaudit_table.csv and results/astr/ast_de_reaudit_summary.json successfully!

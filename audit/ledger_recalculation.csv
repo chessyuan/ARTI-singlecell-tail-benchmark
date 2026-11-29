@@ -1,0 +1,22 @@
+result_id,metric,historical_value,recalculated_value,numeric_assessment,scientific_assessment,reason
+RES-001,cross_plate_mean_l2_distance,12.706,12.70602089881897,MATCH_WITH_TOLERANCE,DESCRIPTIVE_ONLY,Noise floor reproduced; not evidence of efficacy.
+RES-002,replicate_pearson_r,0.293,0.293,MATCH_WITH_TOLERANCE,METADATA_CORRECTED,"Source dose is 0.05 uM, not 0.5 uM; 121 source cells, not 240."
+RES-003,mean_well_to_well_drift,0.0457,0.045691666666666665,MATCH_WITH_TOLERANCE,DESCRIPTIVE_ONLY,Null calibration does not certify the legacy detection threshold.
+RES-004,delta_dispersion,3.088,,BLOCKED_OR_NOT_IDENTIFIABLE,UNSUPPORTED,"Archived 5 uM HOP62 condition is absent. Reconstructed per-plate delta dispersions at 0.05 uM: plate6=2.785, plate14=2.229. No identified calculation supports the archived 3.088."
+RES-005,downsampling_pearson_r,0.7572,0.75721074891499,MATCH_WITH_TOLERANCE,EXPLORATORY,Correlation is not independent biological replication.
+RES-006,pure_g1_arrest_fraction,0.0,0.03825136612021858,DIFFERS,NOT_VALIDATED,"Historical phase labels absent; reconstructed marker scores yield 7/183, not 0/183. Does not establish cell-cycle independence."
+RES-007,log2_fold_change,1.8722,1.8722,MATCH_WITH_TOLERANCE,NOT_SIGNIFICANT_AFTER_BH,"Difference in mean log-normalized expression, not validated log2 fold change; corrected finite-p BH FDR=0.406946; only six tail cells."
+RES-008,null_p99_delta_dispersion,1.7457,1.7457,MATCH_WITH_TOLERANCE,NEGATIVE_CONTROL_FAILED,Null p99 reproduced by rerun; old delta > 0.5 threshold yields 25% false positives.
+RES-009,downsampling_pearson_r_median_50seeds,0.7289,0.7289,MATCH_WITH_TOLERANCE,EXPLORATORY,Top-decile overlap only 0.2222 (30 cells).
+RES-010,cell_cycle_conditioned_dispersion_diff,4.0529,4.052900000000001,MATCH_WITH_TOLERANCE,CIRCULAR_SELECTION,Tail defined by distance and tested on distance; not evidence of orthogonal biological state.
+RES-011,stress_matched_dispersion_diff,5.7963,5.7963,MATCH_WITH_TOLERANCE,CIRCULAR_SELECTION,Same distance-based selection issue; no independent measured survival.
+RES-012,ar1_pseudobulk_l2_pearson_r,-0.0753,-0.0753,MATCH_WITH_TOLERANCE,DESCRIPTIVE_ONLY,Low correlation does not establish biological independence.
+RES-013,qc_pass_cell_count,8534.0,8534.0,MATCH_WITH_TOLERANCE,QC_ONLY,QC count reproduced; true treatment assignment not verified.
+RES-014,cross_system_dtp_spearman_rho,0.6017,,BLOCKED_OR_NOT_IDENTIFIABLE,BLOCKED,No authenticated per-cell sample labels; expression-cluster-to-treatment mapping invalid.
+RES-015,delta_spearman_rho_ast_vs_dominant,-0.0242,,BLOCKED_OR_NOT_IDENTIFIABLE,BLOCKED,No valid longitudinal DTP reference; prior DTP inference and falsification unsupported.
+RES-016,multivariate_OLS_residual_variance,84.84,84.88609243715916,MATCH_WITH_TOLERANCE,DESCRIPTIVE_ONLY,In-sample unexplained variance is not independent biological variance.
+RES-017,pearson_r_plate4_vs_plate14,0.4173,0.41726093979099094,MATCH_WITH_TOLERANCE,DOSE_CONFOUNDED,Many legacy plate4 vs plate14 comparisons match drug and line but not dose; see dose audit.
+RES-018,paired_t_statistic_high_vs_low_dose,5.21,5.206713873282483,MATCH_WITH_TOLERANCE,DOSE_PLATE_CONFOUNDED,No eligible within-plate paired dose contrast in revised Tahoe analysis.
+RES-019,pearson_r_sciplex2_plate_A_vs_B,0.7509,0.7508640571913788,MATCH_WITH_TOLERANCE,PARTIAL_EXTERNAL_SUPPORT,Legacy vehicle false-positive fraction 50%; 93 cells have ambiguous well/plate labels. Revised metric uses verified labels only.
+RES-020,inverse_correlation_arti_vs_pseudobulk_l2,-0.8449,-0.844861861660663,MATCH_WITH_TOLERANCE,PSEUDOREPLICATION,72 h PC9 xenograft; 15 partitions of three treatment samples are not 15 independent replicates.
+RES-021,type_II_anova_drug_variance_pct,22.12,22.12139314112794,MATCH_WITH_TOLERANCE,DESCRIPTIVE_ONLY,Legacy ANOVA does not identify independent causal effects.

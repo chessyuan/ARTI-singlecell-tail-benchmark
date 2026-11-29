@@ -1,0 +1,184 @@
+cell_name,drug,n_cells,n_ast,g1_fraction_all,g1_fraction_ast,is_pure_g1_arrest
+A498,Adagrasib,78,4,0.205,0.25,False
+A498,Almonertinib (hydrochloride),46,2,0.174,0.5,False
+A498,Clonidine (hydrochloride),39,0,0.077,,False
+A498,Raltitrexed,141,8,0.22,0.625,False
+A498,Vinblastine (sulfate),181,9,0.238,0.444,False
+A549,Adagrasib,109,6,0.495,0.5,False
+A549,Almonertinib (hydrochloride),54,3,0.519,0.0,False
+A549,Clonidine (hydrochloride),39,0,0.385,,False
+A549,Raltitrexed,154,10,0.448,0.8,False
+A549,Vinblastine (sulfate),157,8,0.369,0.125,False
+A-172,Adagrasib,94,3,0.319,0.333,False
+A-172,Almonertinib (hydrochloride),49,2,0.286,0.5,False
+A-172,Clonidine (hydrochloride),43,0,0.326,,False
+A-172,Raltitrexed,156,9,0.224,0.222,False
+A-172,Vinblastine (sulfate),180,10,0.289,0.6,False
+A-427,Adagrasib,55,0,0.291,,False
+A-427,Almonertinib (hydrochloride),38,2,0.316,0.5,False
+A-427,Raltitrexed,92,4,0.217,0.75,False
+A-427,Vinblastine (sulfate),89,5,0.292,0.4,False
+AN3 CA,Raltitrexed,36,0,0.222,,False
+AN3 CA,Vinblastine (sulfate),32,0,0.125,,False
+AsPC-1,Adagrasib,68,2,0.721,0.5,False
+AsPC-1,Almonertinib (hydrochloride),45,2,0.711,0.5,False
+AsPC-1,Clonidine (hydrochloride),40,0,0.675,,False
+AsPC-1,Raltitrexed,162,9,0.685,0.222,False
+AsPC-1,Vinblastine (sulfate),188,11,0.707,0.455,False
+BT-474,Adagrasib,45,0,0.444,,False
+BT-474,Almonertinib (hydrochloride),33,2,0.333,1.0,True
+BT-474,Raltitrexed,103,7,0.427,0.429,False
+BT-474,Vinblastine (sulfate),82,5,0.415,0.8,False
+C32,Adagrasib,70,2,0.471,0.0,False
+C32,Almonertinib (hydrochloride),44,2,0.409,1.0,True
+C32,Clonidine (hydrochloride),39,0,0.385,,False
+C32,Raltitrexed,137,8,0.321,0.5,False
+C32,Vinblastine (sulfate),123,6,0.423,0.667,False
+C-33 A,Adagrasib,40,0,0.3,,False
+C-33 A,Almonertinib (hydrochloride),30,0,0.267,,False
+C-33 A,Raltitrexed,96,6,0.26,0.667,False
+C-33 A,Vinblastine (sulfate),81,4,0.222,0.0,False
+CFPAC-1,Adagrasib,86,3,0.535,0.0,False
+CFPAC-1,Almonertinib (hydrochloride),48,2,0.562,0.0,False
+CFPAC-1,Clonidine (hydrochloride),31,0,0.419,,False
+CFPAC-1,Raltitrexed,127,7,0.409,0.571,False
+CFPAC-1,Vinblastine (sulfate),147,7,0.599,0.571,False
+COLO 205,Adagrasib,48,2,0.771,1.0,False
+COLO 205,Almonertinib (hydrochloride),40,2,0.725,0.5,False
+COLO 205,Raltitrexed,110,8,0.645,0.875,False
+COLO 205,Vinblastine (sulfate),82,5,0.744,0.6,False
+H4,Adagrasib,35,0,0.486,,False
+H4,Raltitrexed,56,0,0.304,,False
+H4,Vinblastine (sulfate),41,0,0.512,,False
+HCT15,Adagrasib,36,0,0.472,,False
+HCT15,Clonidine (hydrochloride),30,0,0.433,,False
+HCT15,Raltitrexed,88,4,0.284,0.5,False
+HCT15,Vinblastine (sulfate),70,2,0.429,1.0,True
+HEC-1-A,Adagrasib,93,3,0.14,0.0,False
+HEC-1-A,Almonertinib (hydrochloride),52,2,0.077,0.0,False
+HEC-1-A,Clonidine (hydrochloride),42,0,0.167,,False
+HEC-1-A,Raltitrexed,189,10,0.122,0.5,False
+HEC-1-A,Vinblastine (sulfate),187,11,0.112,0.364,False
+HOP62,Adagrasib,120,6,0.4,0.167,False
+HOP62,Almonertinib (hydrochloride),70,3,0.329,0.333,False
+HOP62,Clonidine (hydrochloride),57,2,0.351,0.0,False
+HOP62,Raltitrexed,175,10,0.383,0.3,False
+HOP62,Vinblastine (sulfate),181,9,0.293,0.0,False
+HS-578T,Adagrasib,49,0,0.469,,False
+HS-578T,Raltitrexed,67,0,0.418,,False
+HS-578T,Vinblastine (sulfate),89,5,0.562,0.8,False
+HT-29,Adagrasib,67,2,0.627,0.5,False
+HT-29,Clonidine (hydrochloride),34,0,0.559,,False
+HT-29,Raltitrexed,138,8,0.457,0.5,False
+HT-29,Vinblastine (sulfate),106,6,0.481,0.667,False
+HepG2/C3A,Adagrasib,48,0,0.667,,False
+HepG2/C3A,Raltitrexed,115,7,0.67,1.0,False
+HepG2/C3A,Vinblastine (sulfate),114,6,0.605,0.5,False
+Hs 766T,Raltitrexed,54,0,0.519,,False
+Hs 766T,Vinblastine (sulfate),62,2,0.532,0.0,False
+J82,Adagrasib,90,4,0.122,0.25,False
+J82,Almonertinib (hydrochloride),43,2,0.07,0.0,False
+J82,Clonidine (hydrochloride),34,0,0.118,,False
+J82,Raltitrexed,137,8,0.161,0.375,False
+J82,Vinblastine (sulfate),126,7,0.143,0.143,False
+KATO III,Adagrasib,78,2,0.462,0.0,False
+KATO III,Almonertinib (hydrochloride),50,2,0.48,0.5,False
+KATO III,Clonidine (hydrochloride),32,0,0.406,,False
+KATO III,Raltitrexed,139,9,0.353,0.444,False
+KATO III,Vinblastine (sulfate),154,8,0.442,0.25,False
+LOX-IMVI,Adagrasib,63,2,0.397,0.5,False
+LOX-IMVI,Almonertinib (hydrochloride),46,2,0.457,0.5,False
+LOX-IMVI,Clonidine (hydrochloride),37,0,0.351,,False
+LOX-IMVI,Raltitrexed,151,9,0.384,0.333,False
+LOX-IMVI,Vinblastine (sulfate),99,5,0.414,0.0,False
+LS 180,Adagrasib,49,2,0.571,0.5,False
+LS 180,Almonertinib (hydrochloride),31,0,0.484,,False
+LS 180,Clonidine (hydrochloride),32,0,0.562,,False
+LS 180,Raltitrexed,120,7,0.375,0.571,False
+LS 180,Vinblastine (sulfate),120,6,0.458,0.333,False
+LoVo,Adagrasib,104,5,0.548,0.6,False
+LoVo,Almonertinib (hydrochloride),60,3,0.55,0.667,False
+LoVo,Clonidine (hydrochloride),49,0,0.551,,False
+LoVo,Raltitrexed,212,12,0.462,0.5,False
+LoVo,Vinblastine (sulfate),226,11,0.549,0.455,False
+MIA PaCa-2,Adagrasib,34,0,0.382,,False
+MIA PaCa-2,Raltitrexed,89,6,0.303,0.333,False
+MIA PaCa-2,Vinblastine (sulfate),73,4,0.329,0.25,False
+NCI-H23,Adagrasib,48,2,0.396,0.0,False
+NCI-H23,Almonertinib (hydrochloride),45,2,0.333,0.0,False
+NCI-H23,Clonidine (hydrochloride),33,0,0.333,,False
+NCI-H23,Raltitrexed,109,8,0.404,0.5,False
+NCI-H23,Vinblastine (sulfate),106,5,0.368,0.4,False
+NCI-H460,Adagrasib,210,12,0.543,0.333,False
+NCI-H460,Almonertinib (hydrochloride),77,5,0.558,0.4,False
+NCI-H460,Clonidine (hydrochloride),83,4,0.398,0.25,False
+NCI-H460,Raltitrexed,365,19,0.548,0.579,False
+NCI-H460,Vinblastine (sulfate),285,15,0.547,0.067,False
+NCI-H1573,Adagrasib,60,2,0.617,0.0,False
+NCI-H1573,Almonertinib (hydrochloride),38,2,0.632,0.0,False
+NCI-H1573,Clonidine (hydrochloride),30,0,0.733,,False
+NCI-H1573,Raltitrexed,126,7,0.571,0.714,False
+NCI-H1573,Vinblastine (sulfate),156,8,0.577,0.375,False
+NCI-H1792,Adagrasib,47,0,0.638,,False
+NCI-H1792,Raltitrexed,101,7,0.653,0.714,False
+NCI-H1792,Vinblastine (sulfate),105,5,0.61,0.6,False
+NCI-H2030,Adagrasib,63,2,0.381,1.0,True
+NCI-H2030,Almonertinib (hydrochloride),43,2,0.326,0.0,False
+NCI-H2030,Clonidine (hydrochloride),35,0,0.257,,False
+NCI-H2030,Raltitrexed,175,10,0.24,0.4,False
+NCI-H2030,Vinblastine (sulfate),150,8,0.347,0.5,False
+NCI-H2347,Adagrasib,63,2,0.238,1.0,True
+NCI-H2347,Almonertinib (hydrochloride),51,2,0.216,0.5,False
+NCI-H2347,Clonidine (hydrochloride),30,0,0.367,,False
+NCI-H2347,Raltitrexed,145,9,0.29,0.556,False
+NCI-H2347,Vinblastine (sulfate),162,8,0.315,0.5,False
+PANC-1,Adagrasib,120,7,0.208,0.429,False
+PANC-1,Almonertinib (hydrochloride),49,2,0.265,0.0,False
+PANC-1,Clonidine (hydrochloride),48,0,0.333,,False
+PANC-1,Raltitrexed,203,12,0.256,0.5,False
+PANC-1,Vinblastine (sulfate),186,10,0.328,0.3,False
+Panc 03.27,Adagrasib,49,2,0.49,0.5,False
+Panc 03.27,Almonertinib (hydrochloride),33,0,0.576,,False
+Panc 03.27,Raltitrexed,92,6,0.543,0.833,False
+Panc 03.27,Vinblastine (sulfate),96,5,0.49,0.6,False
+RKO,Adagrasib,66,2,0.424,0.5,False
+RKO,Almonertinib (hydrochloride),53,2,0.623,0.5,False
+RKO,Clonidine (hydrochloride),34,0,0.412,,False
+RKO,Raltitrexed,129,7,0.403,0.714,False
+RKO,Vinblastine (sulfate),98,5,0.418,0.0,False
+RPMI-7951,Adagrasib,42,0,0.571,,False
+RPMI-7951,Raltitrexed,105,5,0.59,0.4,False
+RPMI-7951,Vinblastine (sulfate),80,4,0.7,0.5,False
+SHP-77,Raltitrexed,76,4,0.303,0.25,False
+SHP-77,Vinblastine (sulfate),68,4,0.382,0.25,False
+SK-MEL-2,Adagrasib,33,0,0.455,,False
+SK-MEL-2,Almonertinib (hydrochloride),31,0,0.355,,False
+SK-MEL-2,Raltitrexed,79,4,0.405,0.75,False
+SK-MEL-2,Vinblastine (sulfate),100,6,0.47,0.667,False
+SNU-1,Raltitrexed,52,2,0.404,1.0,True
+SNU-1,Vinblastine (sulfate),34,0,0.647,,False
+SNU-423,Adagrasib,50,0,0.42,,False
+SNU-423,Clonidine (hydrochloride),34,0,0.529,,False
+SNU-423,Raltitrexed,117,7,0.462,0.429,False
+SNU-423,Vinblastine (sulfate),93,5,0.43,0.6,False
+SW48,Raltitrexed,67,4,0.343,0.25,False
+SW48,Vinblastine (sulfate),91,5,0.363,0.4,False
+SW480,Adagrasib,197,11,0.386,0.545,False
+SW480,Almonertinib (hydrochloride),109,7,0.376,0.429,False
+SW480,Clonidine (hydrochloride),103,6,0.379,0.167,False
+SW480,Raltitrexed,346,19,0.249,0.316,False
+SW480,Vinblastine (sulfate),345,19,0.319,0.158,False
+SW1417,Adagrasib,71,2,0.352,0.5,False
+SW1417,Almonertinib (hydrochloride),35,2,0.486,1.0,True
+SW1417,Clonidine (hydrochloride),32,0,0.344,,False
+SW1417,Raltitrexed,130,9,0.269,0.778,False
+SW1417,Vinblastine (sulfate),128,7,0.344,0.143,False
+SW 900,Adagrasib,57,2,0.509,0.5,False
+SW 900,Almonertinib (hydrochloride),32,0,0.438,,False
+SW 900,Raltitrexed,123,8,0.504,0.375,False
+SW 900,Vinblastine (sulfate),102,6,0.49,0.333,False
+hTERT-HPNE,Adagrasib,62,2,0.645,0.5,False
+hTERT-HPNE,Almonertinib (hydrochloride),32,0,0.594,,False
+hTERT-HPNE,Clonidine (hydrochloride),30,0,0.633,,False
+hTERT-HPNE,Raltitrexed,111,7,0.559,0.857,False
+hTERT-HPNE,Vinblastine (sulfate),92,3,0.62,0.0,False

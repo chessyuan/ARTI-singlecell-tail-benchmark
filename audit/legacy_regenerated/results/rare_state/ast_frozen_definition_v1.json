@@ -1,0 +1,25 @@
+{
+  "definition_version": "v1.0.0_frozen",
+  "timestamp": "2026-09-28",
+  "feature_space": "Top 1000 highly variable genes (counts-per-10k log1p normalized)",
+  "latent_representation": "PCA (5 components) fitted on condition viable cells",
+  "qc_viability_filters": {
+    "max_pct_mito": 15.0,
+    "min_total_counts": 800,
+    "min_n_genes": 300,
+    "min_viable_cells_per_condition": 30
+  },
+  "primary_tail_metric": "Dispersion divergence (mean distance from condition median in 5-PC space)",
+  "tail_quantile_primary": 0.05,
+  "tail_quantiles_sensitivity": [
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "astr_score_formula": "delta_dispersion / 2.0 (standardized excess dispersion over matched DMSO)",
+  "statistical_significance_criterion": "delta_dispersion > 0.50 and N_viable >= 30",
+  "downsampling_robustness_r": 0.7572,
+  "cell_cycle_independence": "Verified non-pure G1 arrest across 100% of tested conditions",
+  "status": "FROZEN_BEFORE_EXTERNAL_VALIDATION"
+}
