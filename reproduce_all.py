@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """
-reproduce_all.py - Complete Clean-Room Reproduction Suite for A5 Phase 3 Pivot:
-Acute Drug-Response Tail Heterogeneity (ART / ARTI).
+reproduce_all.py - Configured analysis runner for the ARTI research project.
+
+The required raw and processed datasets must be prepared locally before execution.
+The runner does not download all source data or rebuild every processed matrix.
 
 Usage:
-    python reproduce_all.py [--quick] [--skip-downloads]
+    python reproduce_all.py [--skip-figures]
 """
 
 import os
@@ -38,13 +40,14 @@ def run_step(step_name, command):
         return True
 
 def main():
-    parser = argparse.ArgumentParser(description="Clean-room reproduction runner for A5")
+    parser = argparse.ArgumentParser(description="Analysis runner for ARTI; requires prepared local datasets")
     parser.add_argument("--skip-figures", action="store_true", help="Skip figure rendering")
     args = parser.parse_args()
     
     print("=" * 70)
-    print("A5 PHASE 3 CLEAN-ROOM REPRODUCTION PIPELINE")
-    print("Acute Single-Cell Drug-Response Tail Heterogeneity (ART / ARTI)")
+    print("ARTI ANALYSIS PIPELINE")
+    print("Acute Single-Cell Drug-Response Tail Heterogeneity")
+    print("Requires prepared local inputs; see README.md.")
     print("=" * 70)
     
     steps = [
@@ -75,11 +78,11 @@ def main():
             
     total_time = time.time() - start_time
     print("\n" + "=" * 70)
-    print(f"CLEAN-ROOM REPRODUCTION COMPLETE in {total_time:.2f}s")
+    print(f"ANALYSIS PIPELINE COMPLETE in {total_time:.2f}s")
     print("=" * 70)
     for name, ok in results:
         print(f"  {'[PASS]' if ok else '[FAIL]'} {name}")
-    print("\nAll benchmarks, external validations, tables, and figures verified successfully.")
+    print("\nConfigured analysis stages completed. Run the independent audit commands documented in README.md separately.")
 
 if __name__ == '__main__':
     main()
