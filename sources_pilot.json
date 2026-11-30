@@ -1,0 +1,110 @@
+[
+  {
+    "path": "data_raw/external_acute/sciplex2/GSM4150377_sciPlex2_A549_Transcription_Modulators_UMI.count.matrix.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150377/suppl/GSM4150377_sciPlex2_A549_Transcription_Modulators_UMI.count.matrix.gz",
+    "size_bytes": 182131666,
+    "sha256": "d295e38924d7b4cab0b9be1087c0ac7aeca2a3dac634359919e85bcc57696685"
+  },
+  {
+    "path": "data_raw/external_acute/sciplex2/GSM4150377_sciPlex2_A549_Transcription_Modulators_cell.annotations.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150377/suppl/GSM4150377_sciPlex2_A549_Transcription_Modulators_cell.annotations.txt.gz",
+    "size_bytes": 64843,
+    "sha256": "bd3a14187c2d56c87717f74811aad93bf971938adf941ab4d0b30af1645206a4"
+  },
+  {
+    "path": "data_raw/external_acute/sciplex2/GSM4150377_sciPlex2_A549_Transcription_Modulators_gene.annotations.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150377/suppl/GSM4150377_sciPlex2_A549_Transcription_Modulators_gene.annotations.txt.gz",
+    "size_bytes": 430187,
+    "sha256": "fb60559c1e17fe2d0c8b903f8ae273aedfb8fd2440f649a432fc2812bce69363"
+  },
+  {
+    "path": "data_raw/external_acute/sciplex2/GSM4150377_sciPlex2_hashSampleSheet.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150377/suppl/GSM4150377_sciPlex2_hashSampleSheet.txt.gz",
+    "size_bytes": 1694,
+    "sha256": "1a3a925cbd59e256f19c286d9a0f7dff42289900951b72f754f022a64adc355f"
+  },
+  {
+    "path": "data_raw/external_acute/sciplex2/GSM4150377_sciPlex2_pData.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150377/suppl/GSM4150377_sciPlex2_pData.txt.gz",
+    "size_bytes": 886907,
+    "sha256": "47d6d2a72c907e11b4ebb30ceadf8fd3e7b8fa6ab2a6206550c3b877cefa267f"
+  },
+  {
+    "path": "data_raw/tahoe/cell_line_metadata.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/cell_line_metadata.parquet",
+    "size_bytes": 19040,
+    "sha256": "67641f5bdd3fb077978ff1fec4d0d617490674bcd42850515ae3997194c29d4d"
+  },
+  {
+    "path": "data_raw/tahoe/drug_metadata.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/drug_metadata.parquet",
+    "size_bytes": 40475,
+    "sha256": "7a04c7a6611e74c92253163b994ff0a47191928ee7511f1c2ca508cee0e79f28"
+  },
+  {
+    "path": "data_raw/tahoe/gene_metadata.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/gene_metadata.parquet",
+    "size_bytes": 1326799,
+    "sha256": "d6104d1ca570d94832be0d27ffe8b7e4e54cfd366c9080239219f9c406eb751c"
+  },
+  {
+    "path": "data_raw/tahoe/sample_metadata.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/sample_metadata.parquet",
+    "size_bytes": 65636,
+    "sha256": "33167f0ce28cff8357c503cda67d1c7fea200bff6918ee1de3c4f3549175b9d3"
+  },
+  {
+    "path": "data_raw/tahoe/shard_00000.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-00000-of-03388.parquet",
+    "size_bytes": 71186527,
+    "sha256": "50c176f5986283a54a9dddab232b291328b6a906b2f2651534618692e03714a1"
+  },
+  {
+    "path": "data_raw/tahoe/shard_00035.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-00035-of-03388.parquet",
+    "size_bytes": 94021575,
+    "sha256": "f43b1d7f1d208998903c8eb8c1dc532416793848b7f32d3b63f7f67e2d2d77fd"
+  },
+  {
+    "path": "data_raw/tahoe/shard_00039.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-00039-of-03388.parquet",
+    "size_bytes": 84746807,
+    "sha256": "8e7af2f73f2569c8680ba35eef72ec085f7a666f37ca4125fa0bf2823e343238"
+  },
+  {
+    "path": "data_raw/tahoe/shard_00625.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-00625-of-03388.parquet",
+    "size_bytes": 114177219,
+    "sha256": "bb86fe2de2844603137bf55a787678521dbf017b206fb00621061b4be047dea9"
+  },
+  {
+    "path": "data_raw/tahoe/shard_00630.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-00630-of-03388.parquet",
+    "size_bytes": 107306042,
+    "sha256": "ac398a6c7aa092cf4e8877ea0eee6ae4865a526a6ab629ee661b435c8a8dbed8"
+  },
+  {
+    "path": "data_raw/tahoe/shard_02594.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-02594-of-03388.parquet",
+    "size_bytes": 96767771,
+    "sha256": "d9f31565ff3abc698a796aadac47650463749c486c7fe5d6d78430ba5e8caf92"
+  },
+  {
+    "path": "data_raw/tahoe/shard_02701.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-02701-of-03388.parquet",
+    "size_bytes": 110500239,
+    "sha256": "7da29e22dde65f13172cff3e9f4fc8e56177b7e55f3c41913089d986572fec9c"
+  },
+  {
+    "path": "data_raw/tahoe/shard_02741.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-02741-of-03388.parquet",
+    "size_bytes": 111762083,
+    "sha256": "6d3aeac4b8fba0027ffc74aa77c3a6f4e87fd3e7d56e01a56e6fa37c275053b6"
+  },
+  {
+    "path": "data_raw/tahoe/shard_02748.parquet",
+    "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/data/train-02748-of-03388.parquet",
+    "size_bytes": 96543508,
+    "sha256": "e1e67817e70ee4a74c80210ebb80bb2589dc97f3a90d2fee147aa1af148f1a28"
+  }
+]

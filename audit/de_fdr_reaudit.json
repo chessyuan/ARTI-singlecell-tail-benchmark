@@ -1,8 +1,0 @@
-{
-  "tests_total": 1000,
-  "finite_valid_p_values": 994,
-  "mt2a_raw_p": 0.004433781,
-  "mt2a_bh_fdr": 0.40694633350000003,
-  "genes_fdr_lt_0_05": 0,
-  "genes_fdr_lt_0_10": 0
-}

@@ -1,0 +1,28 @@
+name: Reproducibility checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile source
+        run: python -m compileall -q reproduce.py validate.py make_figures.py src tests
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate frozen expanded results
+        run: python validate.py results/expanded
+      - name: Regenerate figures
+        run: python make_figures.py

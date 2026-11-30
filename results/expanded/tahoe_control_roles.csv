@@ -1,0 +1,127 @@
+dataset,stratum,set,role,well,n_cells
+Tahoe,A-172,plate14,baseline,smp_2837,61
+Tahoe,A-172,plate14,null,smp_2838,70
+Tahoe,A-172,plate6,baseline,smp_2069,165
+Tahoe,A-172,plate6,null,smp_2070,161
+Tahoe,A-427,plate6,baseline,smp_2069,77
+Tahoe,A-427,plate6,null,smp_2070,92
+Tahoe,A498,plate14,baseline,smp_2837,43
+Tahoe,A498,plate14,null,smp_2838,60
+Tahoe,A498,plate6,baseline,smp_2069,141
+Tahoe,A498,plate6,null,smp_2070,133
+Tahoe,A549,plate14,baseline,smp_2837,41
+Tahoe,A549,plate14,null,smp_2838,67
+Tahoe,A549,plate6,baseline,smp_2069,131
+Tahoe,A549,plate6,null,smp_2070,182
+Tahoe,AN3 CA,plate6,baseline,smp_2070,49
+Tahoe,AsPC-1,plate14,baseline,smp_2838,57
+Tahoe,AsPC-1,plate6,baseline,smp_2069,102
+Tahoe,AsPC-1,plate6,null,smp_2070,181
+Tahoe,BT-474,plate6,baseline,smp_2069,81
+Tahoe,BT-474,plate6,null,smp_2070,97
+Tahoe,C-33 A,plate14,baseline,smp_2838,43
+Tahoe,C-33 A,plate6,baseline,smp_2069,68
+Tahoe,C-33 A,plate6,null,smp_2070,87
+Tahoe,C32,plate14,baseline,smp_2838,56
+Tahoe,C32,plate6,baseline,smp_2069,93
+Tahoe,C32,plate6,null,smp_2070,136
+Tahoe,CFPAC-1,plate6,baseline,smp_2069,84
+Tahoe,CFPAC-1,plate6,null,smp_2070,104
+Tahoe,COLO 205,plate6,baseline,smp_2069,49
+Tahoe,COLO 205,plate6,null,smp_2070,66
+Tahoe,H4,plate6,baseline,smp_2070,44
+Tahoe,HCT15,plate6,baseline,smp_2069,56
+Tahoe,HCT15,plate6,null,smp_2070,90
+Tahoe,HEC-1-A,plate14,baseline,smp_2837,52
+Tahoe,HEC-1-A,plate14,null,smp_2838,55
+Tahoe,HEC-1-A,plate6,baseline,smp_2069,112
+Tahoe,HEC-1-A,plate6,null,smp_2070,120
+Tahoe,HOP62,plate14,baseline,smp_2837,52
+Tahoe,HOP62,plate14,null,smp_2838,75
+Tahoe,HOP62,plate6,baseline,smp_2069,149
+Tahoe,HOP62,plate6,null,smp_2070,185
+Tahoe,HS-578T,plate6,baseline,smp_2069,90
+Tahoe,HS-578T,plate6,null,smp_2070,81
+Tahoe,HT-29,plate14,baseline,smp_2837,44
+Tahoe,HT-29,plate14,null,smp_2838,53
+Tahoe,HT-29,plate6,baseline,smp_2069,108
+Tahoe,HT-29,plate6,null,smp_2070,118
+Tahoe,HepG2/C3A,plate14,baseline,smp_2838,52
+Tahoe,HepG2/C3A,plate6,baseline,smp_2069,60
+Tahoe,HepG2/C3A,plate6,null,smp_2070,105
+Tahoe,Hs 766T,plate6,baseline,smp_2069,54
+Tahoe,Hs 766T,plate6,null,smp_2070,49
+Tahoe,J82,plate14,baseline,smp_2837,42
+Tahoe,J82,plate14,null,smp_2838,68
+Tahoe,J82,plate6,baseline,smp_2069,143
+Tahoe,J82,plate6,null,smp_2070,148
+Tahoe,KATO III,plate14,baseline,smp_2838,45
+Tahoe,KATO III,plate6,baseline,smp_2069,112
+Tahoe,KATO III,plate6,null,smp_2070,121
+Tahoe,LOX-IMVI,plate14,baseline,smp_2838,48
+Tahoe,LOX-IMVI,plate6,baseline,smp_2069,115
+Tahoe,LOX-IMVI,plate6,null,smp_2070,121
+Tahoe,LS 180,plate14,baseline,smp_2837,49
+Tahoe,LS 180,plate14,null,smp_2838,51
+Tahoe,LS 180,plate6,baseline,smp_2069,83
+Tahoe,LS 180,plate6,null,smp_2070,70
+Tahoe,LoVo,plate14,baseline,smp_2837,62
+Tahoe,LoVo,plate14,null,smp_2838,63
+Tahoe,LoVo,plate6,baseline,smp_2069,117
+Tahoe,LoVo,plate6,null,smp_2070,176
+Tahoe,MIA PaCa-2,plate6,baseline,smp_2069,71
+Tahoe,MIA PaCa-2,plate6,null,smp_2070,84
+Tahoe,NCI-H1573,plate14,baseline,smp_2838,56
+Tahoe,NCI-H1573,plate6,baseline,smp_2069,93
+Tahoe,NCI-H1573,plate6,null,smp_2070,113
+Tahoe,NCI-H1792,plate6,baseline,smp_2069,74
+Tahoe,NCI-H1792,plate6,null,smp_2070,101
+Tahoe,NCI-H2030,plate14,baseline,smp_2837,65
+Tahoe,NCI-H2030,plate14,null,smp_2838,70
+Tahoe,NCI-H2030,plate6,baseline,smp_2069,120
+Tahoe,NCI-H2030,plate6,null,smp_2070,105
+Tahoe,NCI-H23,plate14,baseline,smp_2837,42
+Tahoe,NCI-H23,plate14,null,smp_2838,52
+Tahoe,NCI-H23,plate6,baseline,smp_2069,98
+Tahoe,NCI-H23,plate6,null,smp_2070,135
+Tahoe,NCI-H2347,plate14,baseline,smp_2838,42
+Tahoe,NCI-H2347,plate6,baseline,smp_2069,109
+Tahoe,NCI-H2347,plate6,null,smp_2070,95
+Tahoe,NCI-H460,plate14,baseline,smp_2837,99
+Tahoe,NCI-H460,plate14,null,smp_2838,126
+Tahoe,NCI-H460,plate6,baseline,smp_2069,175
+Tahoe,NCI-H460,plate6,null,smp_2070,280
+Tahoe,PANC-1,plate14,baseline,smp_2837,68
+Tahoe,PANC-1,plate14,null,smp_2838,64
+Tahoe,PANC-1,plate6,baseline,smp_2069,175
+Tahoe,PANC-1,plate6,null,smp_2070,186
+Tahoe,Panc 03.27,plate6,baseline,smp_2069,59
+Tahoe,Panc 03.27,plate6,null,smp_2070,67
+Tahoe,RKO,plate14,baseline,smp_2838,48
+Tahoe,RKO,plate6,baseline,smp_2069,117
+Tahoe,RKO,plate6,null,smp_2070,130
+Tahoe,RPMI-7951,plate6,baseline,smp_2069,66
+Tahoe,RPMI-7951,plate6,null,smp_2070,91
+Tahoe,SHP-77,plate6,baseline,smp_2069,65
+Tahoe,SHP-77,plate6,null,smp_2070,92
+Tahoe,SK-MEL-2,plate6,baseline,smp_2069,74
+Tahoe,SK-MEL-2,plate6,null,smp_2070,81
+Tahoe,SNU-1,plate6,baseline,smp_2069,50
+Tahoe,SNU-1,plate6,null,smp_2070,51
+Tahoe,SNU-423,plate14,baseline,smp_2838,46
+Tahoe,SNU-423,plate6,baseline,smp_2069,85
+Tahoe,SNU-423,plate6,null,smp_2070,106
+Tahoe,SW 900,plate6,baseline,smp_2069,75
+Tahoe,SW 900,plate6,null,smp_2070,82
+Tahoe,SW1417,plate14,baseline,smp_2838,51
+Tahoe,SW1417,plate6,baseline,smp_2069,87
+Tahoe,SW1417,plate6,null,smp_2070,82
+Tahoe,SW48,plate6,baseline,smp_2069,48
+Tahoe,SW48,plate6,null,smp_2070,58
+Tahoe,SW480,plate14,baseline,smp_2837,89
+Tahoe,SW480,plate14,null,smp_2838,129
+Tahoe,SW480,plate6,baseline,smp_2069,242
+Tahoe,SW480,plate6,null,smp_2070,323
+Tahoe,hTERT-HPNE,plate14,baseline,smp_2838,49
+Tahoe,hTERT-HPNE,plate6,baseline,smp_2069,82
+Tahoe,hTERT-HPNE,plate6,null,smp_2070,129
