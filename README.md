@@ -74,8 +74,8 @@ The verified run produced 17 result artifacts that were byte-identical across tw
 The nine-shard pilot is preserved under `results/pilot/`; reproduce it with:
 
 ```powershell
-python reproduce.py --pilot
-python validate.py results\pilot
+python reproduce.py --pilot --out results\pilot_rerun
+python validate.py results\pilot_rerun
 ```
 
 Figures can be regenerated with `python make_figures.py`.
