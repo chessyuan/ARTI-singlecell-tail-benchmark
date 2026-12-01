@@ -107,3 +107,5 @@ No journal publication or DOI is claimed. See [CITATION.cff](CITATION.cff) for r
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Maintained by [ChessYuan](https://chessyuan.com/).
